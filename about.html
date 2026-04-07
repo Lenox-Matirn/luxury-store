@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Luxury Store Kenya</title>
+    <meta name="description"
+        content="Discover the story behind Luxury Store Kenya - premium, modern, and eco-friendly footwear.">
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .about-section {
+            padding: 150px 24px 100px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .about-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .about-header h1 {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            margin-bottom: 20px;
+        }
+
+        .about-header p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .about-image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image-wrapper:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-content h2 {
+            font-size: 2rem;
+            margin-bottom: 24px;
+            color: var(--accent);
+        }
+
+        .about-content p {
+            margin-bottom: 24px;
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .mission-box {
+            background: var(--bg-surface);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 40px;
+        }
+
+        .mission-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">LUXURY<span>Store</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="story.html">Our Story</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" onclick="window.location.href='index.html'">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-header">
+            <h1>We Are <span class="text-gradient">Luxury Store Kenya</span></h1>
+            <p>Redefining urban footwear. Elevate your street style with our curated selection of premium, modern select
+                sneakers designed for performance and aesthetics.</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Urban Sneaker Culture">
+            </div>
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Born from a passion for sneaker culture and a vision to bring high-end style to Kenya, Luxury Store
+                    Kenya started as an exclusive hub for limited drops.</p>
+                <p>We blend modern minimalist design with the raw energy of street fashion. Every pair of shoes is
+                    carefully sourced to ensure authenticity, quality, and a commitment to eco-conscious practices.</p>
+
+                <div class="mission-box">
+                    <h3>The Mission</h3>
+                    <p>To provide modern urban athletes and fashion-conscious individuals with access to premium,
+                        trend-setting sneakers without compromising on sustainability.</p>
+                </div>
+
+                <a href="index.html#shop" class="btn btn-primary" style="margin-top: 32px;">Shop The Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid" style="max-width: 1000px; margin: 0 auto; margin-bottom: 60px;">
+            <div class="footer-col brand-col">
+                <h3>LUXURY<span class="text-highlight">Store</span></h3>
+                <p>Move fluidly through the concrete jungle.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="index.html#shop">Men's</a>
+                <a href="index.html#shop">Women's</a>
+                <a href="index.html#shop">Limited Edition</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Returns</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Luxury Store Kenya. Built with Antigravity.</p>
+        </div>
+    </footer>
+
+    <!-- AI Chat Agent Widget -->
+    <button class="ai-chat-btn" id="ai-chat-btn" aria-label="Open AI Assistant">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+        </svg>
+    </button>
+
+    <div class="ai-chat-window" id="ai-chat-window">
+        <div class="chat-header">
+            <h4>
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                AI Assistant
+            </h4>
+            <div class="header-actions">
+                <a href="https://wa.me/254701089839" target="_blank" class="whatsapp-icon-link" title="Chat on WhatsApp">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-2.32 0-4.519.903-6.16 2.544-1.64 1.64-2.543 3.838-2.543 6.158 0 1.934.629 3.755 1.812 5.253l-1.19 4.346 4.453-1.168c1.42.77 3.012 1.178 4.628 1.178 2.32 0 4.519-.903 6.16-2.544 1.64-1.64 2.543-3.838 2.543-6.158 0-2.32-.903-4.519-2.543-6.16-1.641-1.64-3.84-2.549-6.16-2.549zm5.346 11.233c-.229.645-1.134 1.185-1.579 1.258-.445.073-.896.128-2.329-.441-1.742-.693-2.857-2.457-2.944-2.572-.087-.116-.708-.941-.708-1.792 0-.851.445-1.268.604-1.442.159-.174.346-.217.462-.217.116 0 .231 0 .332.005.105.004.246-.04.385.293.144.346.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.101-.177.211-.077.382.1.171.444.733.953 1.186.656.584 1.21.765 1.382.851.173.087.274.072.375-.043.101-.116.434-.506.549-.68.116-.173.231-.144.39-.087.159.058 1.011.477 1.184.564.173.087.289.13.332.202.043.073.043.419-.186 1.064z"/></svg>
+                </a>
+                <button class="close-chat" id="close-chat-btn">✕</button>
+            </div>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="chat-msg bot">Hi! I'm the Luxury Store AI. How can I help you find the perfect sneakers today?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Ask about shoes, sizes, shipping..." autocomplete="off">
+            <button id="send-chat-btn">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                </svg>
+            </button>
+        </div>
+        <a href="https://wa.me/254701089839" target="_blank" class="whatsapp-chat-btn" id="whatsapp-redirect-btn">
+            Chat on WhatsApp
+        </a>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        // Simple scroll effect for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.style.padding = '0';
+                nav.style.background = 'rgba(9, 10, 15, 0.95)';
+            } else {
+                nav.style.padding = '10px 0';
+                nav.style.background = 'rgba(9, 10, 15, 0.85)';
+            }
+        });
+    </script>
+</body>
+
+</html>
